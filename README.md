@@ -1,52 +1,49 @@
-# 👋 Hi, I'm Ushadevi P
+&#x20;\<div align="center">
+
+# Hi, I'm UshaDevi P 👋
 
 ### Software Developer | Full Stack Developer
 
-**Building practical applications. Solving real-world problems. Growing through code.**
+**Building practical applications with Java, Spring Boot, React.js and MySQL.**
 
-I'm a 2026 B.Tech Information Technology graduate passionate about software development, full-stack engineering and problem-solving. I enjoy transforming ideas into functional applications using Java, Spring Boot, React.js and MySQL.
 
----
 
-## 💫 About Me
-
-- 🎓 B.Tech Information Technology Graduate — 2026
-- 💻 Interested in Software Engineering and Full Stack Development
-- ☕ Working with Java, Spring Boot and REST APIs
-- ⚛️ Building interactive web applications using React.js
-- 🗄️ Interested in database design and management using MySQL
-- 🧠 Solved 300+ problems across LeetCode, HackerRank and GeeksforGeeks
-- 🚀 Building practical projects and continuously improving my development skills
+\</div>
 
 ---
 
-## 🧰 Technology Stack
+## 👩‍💻 About Me
 
-### Programming Languages
+- 🎓 B.Tech Information Technology graduate — 2026
+- 💻 Interested in Software Development and Full Stack Engineering
+- ☕ Working with Java, Spring Boot, React.js and MySQL
+- 🧠 Solved 300+ DSA problems across coding platforms
+- 🚀 Building projects that solve practical problems
+- 📚 Continuously learning, experimenting and improving
+
+## 🛠️ Tech Stack
+
+**Languages**
 
 
 
 \
 
 
-### Frontend Development
+**Frontend**
+
+
+\
+
+
+**Backend & Database**
 
 
 
 \
 
 
-### Backend Development
-
-
-\
-
-
-### Database
-
-
-
-### Tools & Platforms
+**Tools**
 
 
 
@@ -58,106 +55,94 @@ I'm a 2026 B.Tech Information Technology graduate passionate about software deve
 
 ## 🚀 Featured Projects
 
-### 01. VocalForge AI
+\<table>
+\<tr>
+\<td width="50%">
 
-**AI-Powered Vocal Coaching Platform**
+### 🌤️ DayPilot AI
 
-An application designed to help users analyze their singing performance and improve their vocal skills.
+An AI-powered productivity and routine management application.
 
-- AI-powered vocal analysis and feedback.
-- Pitch analysis and improvement suggestions.
-- Personalized recommendations.
+**Tech:** React.js · Spring Boot · MySQL
 
-**Tech Stack:** React.js | Spring Boot | Python | MySQL
+[View Repository](https://github.com/Ushadevi202/daypilot-ai)
 
-[Explore Project →](https://github.com/Ushadevi202/VocalForge-AI)
+\</td>
+\<td width="50%">
 
----
+### 🎤 VocalForge AI
 
-### 02. DayPilot AI
+An AI-powered vocal coaching platform focused on helping users improve their singing.
 
-**AI-Powered Productivity & Job Application Tracker**
+**Tech:** React.js · Spring Boot · Python · MySQL
 
-A productivity platform designed to manage daily routines, flexible tasks and job applications.
+[View Repository](https://github.com/Ushadevi202/VocalForge-AI)
 
-- Daily task and routine management.
-- Job application tracking.
-- Exploring Gmail and Google Calendar integrations.
-- Cross-device productivity workflows.
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
 
-**Tech Stack:** React.js | Spring Boot | MySQL
+### ⚡ AI Cost Gateway
 
-[Explore Project →](https://github.com/Ushadevi202/daypilot-ai)
+A backend gateway project exploring API rate limiting, caching, failover and cost tracking.
 
----
+**Tech:** Java · Spring Boot
 
-### 03. AI Cost Gateway
+[View Repository](https://github.com/Ushadevi202/ai-cost-gateway)
 
-**AI Provider Management Gateway**
+\</td> \<td width="50%">
 
-A backend gateway designed to manage application interactions with AI providers.
+### 📚 Library Management System
 
-- API rate limiting.
-- Response caching.
-- Provider failover.
-- Per-team cost tracking.
+A Java desktop application for managing library records and operations.
 
-**Tech Stack:** Java | Spring Boot
+**Tech:** Java · JDBC · MySQL
 
-[Explore Project →](https://github.com/Ushadevi202/ai-cost-gateway)
-
----
-
-### 04. Full Stack Lab
-
-**Web Development Projects**
-
-A collection of practical web development exercises and projects demonstrating frontend development skills.
-
-**Tech Stack:** HTML | CSS | JavaScript
-
-[Explore Project →](https://github.com/Ushadevi202/Full-Stack-Lab)
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## 🧠 Problem Solving
+## 🧩 Problem Solving
 
-I enjoy improving my logical thinking and algorithmic problem-solving skills.
-
-- 300+ coding problems solved.
+- 300+ problems solved across LeetCode, HackerRank and GeeksforGeeks.
 - Practicing Data Structures and Algorithms using Java.
-- Exploring arrays, strings, linked lists, trees, graphs, greedy algorithms and dynamic programming.
-
-**Coding Platforms:**
-
-[LeetCode](https://leetcode.com/) | [HackerRank](https://www.hackerrank.com/) | [GeeksforGeeks](https://www.geeksforgeeks.org/)
-
----
-
-## 📚 Currently Learning
-
-- Advanced Java and Object-Oriented Programming
-- Spring Boot and REST API development
-- React.js and frontend application development
-- SQL and database management
-- Software architecture and system design
-- Writing clean, maintainable and testable code
+- Interested in problem-solving patterns, optimization and writing efficient code.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ushadevi202&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ushadevi202\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ushadevi202&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ushadevi202\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Ushadevi202&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ushadevi202\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ushadevi202&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ushadevi202\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Ushadevi202&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ushadevi202\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
-## 🤝 Let's Connect
+## 🌱 Currently Exploring
 
-I'm interested in connecting with developers, collaborating on interesting projects and exploring software development opportunities.
-
-\
-
+- Advanced Java and Spring Boot
+- Full Stack Application Development
+- REST API design and integration
+- Data Structures and Algorithms
+- Building practical AI-powered applications
 
 ---
 
-\<p align="center">   \<b>BUILD • LEARN • SOLVE • CREATE\</b>   \<br/>   \<sub>Turning curiosity into code, and ideas into applications. 🚀\</sub> \</p>
+\<div align="center">
+
+### ✨ Learn. Build. Solve. Create.
+
+**Thanks for visiting my profile!**
+
+
+
+\</div>
