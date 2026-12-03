@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # Hi, I'm UshaDevi P 👋
 
@@ -6,9 +6,7 @@
 
 **Building practical applications with Java, Spring Boot, React.js and MySQL.**
 
-
-
-\</div>
+</div>
 
 ---
 
@@ -21,43 +19,6 @@
 - 🚀 Building projects that solve practical problems
 - 📚 Continuously learning, experimenting and improving
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-
-
-\
-
-
-**Frontend**
-
-
-\
-
-
-**Backend & Database**
-
-
-
-\
-
-
-**Tools**
-
-
-
-
-\
-
-
----
-
-## 🚀 Featured Projects
-
-\<table>
-\<tr>
-\<td width="50%">
 
 ### 🌤️ DayPilot AI
 
@@ -67,8 +28,6 @@ An AI-powered productivity and routine management application.
 
 [View Repository](https://github.com/Ushadevi202/daypilot-ai)
 
-\</td>
-\<td width="50%">
 
 ### 🎤 VocalForge AI
 
